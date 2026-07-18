@@ -1,0 +1,32 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Data generated at runtime
+data/incidents.db
+data/blocked_ips.json
+data/cyberguard.log
+reports/generated/*.csv
+reports/generated/*.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
